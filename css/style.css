@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --Green500: hsl(158, 36%, 37%);
+  --Green700: hsl(158, 42%, 18%);
+  --Black: hsl(212, 21%, 14%);
+  --Grey: hsl(228, 12%, 48%);
+  --Cream: hsl(30, 38%, 92%);
+  --White: hsl(0, 0%, 100%);
+}
+
+body {
+  background-color: var(--Cream);
+  font-family: "Montserrat", sans-serif;
+  padding: 4.5rem 0;
+}
+
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  opacity: 0.9;
+}
+
+.product-card {
+  background-color: var(--White);
+  border-radius: 12px;
+  overflow: hidden;
+  max-width: 375px;
+}
+.product-card__image img {
+  width: 100%;
+  display: block;
+  opacity: none;
+}
+.product-card__content {
+  padding: 1.5rem;
+}
+.product-card__category {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.75rem;
+  color: var(--Grey);
+  font-weight: 500;
+}
+.product-card__title {
+  font-size: 2rem;
+  margin: 0.75rem 0;
+  color: var(--Black);
+  font-family: "Fraunces", serif;
+}
+.product-card__description {
+  font-size: 1rem;
+  color: var(--Grey);
+  line-height: 1.6;
+  font-weight: 500;
+}
+.product-card__prices {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+.product-card__price {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--Green500);
+  font-family: "Fraunces", serif;
+}
+.product-card__price--old {
+  font-size: 0.9rem;
+  text-decoration: line-through;
+  color: var(--Grey);
+  font-weight: 500;
+}
+.product-card__button {
+  width: 100%;
+  padding: 1rem;
+  border: none;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  background-color: var(--Green500);
+  color: var(--White);
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.product-card__button:hover {
+  background-color: var(--Green700);
+}
+.product-card__button:focus {
+  background-color: var(--Grey);
+}
+.product-card__button--icon {
+  width: 16px;
+  height: 16px;
+}
+
+@media (min-width: 768px) {
+  .product-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 700px;
+  }
+  .product-card__image img {
+    height: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+}
